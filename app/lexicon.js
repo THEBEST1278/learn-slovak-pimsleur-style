@@ -910,3 +910,28 @@ return {
   "žltá": L("yellow", ["yellow"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "prepáč": { en: "sorry (to a friend)", match: ["sorry"] },
+  "meškám": { en: "I'm late", match: ["i'm late"] },
+  "autobuse": { en: "(on) the bus", match: ["the bus"] },
+  "kaviarni": { en: "(in) a café", match: ["café"] },
+  "choď": { en: "go!", match: ["go"] },
+  "potrebujeme": { en: "we need", match: ["we need"] },
+  "mlieko": { en: "milk", match: ["milk"] },
+  "vajcia": { en: "eggs", match: ["eggs"] },
+  "nekupuj": { en: "don't buy", match: ["don't buy"] },
+  "jedlo": { en: "food", match: ["food"] },
+  "zlatko": { en: "darling, dear", match: ["dear"] },
+  "hovorí": { en: "(he, she) says", match: ["says"] },
+  "pi": { en: "drink!", match: ["drink"] },
+  "spi": { en: "sleep!", match: ["sleep"] },
+  "nechoď": { en: "don't go", match: ["don't go"] },
+  "povedala": { en: "(she) said", match: ["said"] },
+  "peňaženka": { en: "a wallet", match: ["wallet"] },
+  "bála": { en: "(she) was worried, afraid (bála sa)", match: ["was", "worried"] },
+  "muž": { en: "a man", match: ["a man"] },
+  "povedal": { en: "(he) said", match: ["said"] },
+  "vaša": { en: "your (politely)", match: ["your"] },
+});

@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 823 recorded so far.
+For a woman: these are the forms a woman says. 0 of 855 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1013,3 +1013,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1ca4b28513` | dub | dup | name of -b, -d, -z (letter) |  |
 | `9660163d87` | včera | FCHEH-ra | name of v- (letter) |  |
 | `25a1693de4` | zelenina | ZEH-leh-nyi-na | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Slovak | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `65e3b1cb7d` | otvorené | OT-vo-reh-neh | Signs in town: Open |  |
+| `493351ea0d` | dnes zatvorené | dnyes ZAT-vo-reh-neh | Signs in town: Closed today |  |
+| `2163c9f9bb` | záchod | ZAH-khot | Signs in town: Toilet |  |
+| `ea3c80eb82` | lekáreň | LEH-kah-renʸ | Signs in town: Pharmacy |  |
+| `6d7538c051` | dobrý deň! volám sa Zuzana. | DO-bree dyenʸ! VO-lahm sa ZU-za-na. | Zuzana introduces herself: Hello! My name is Zuzana. |  |
+| `ef476d3b4f` | bývam v Bratislave. | BEE-vam v BRA-ti-sla-veh. | Zuzana introduces herself: I live in Bratislava. |  |
+| `2e59401dee` | mám tridsať rokov a som učiteľka. | mahm TRIT-satʸ RO-koh a som U-chi-tyelʸ-ka. | Zuzana introduces herself: I'm thirty, and I'm a teacher. |  |
+| `69492982d0` | som vydatá a mám dve deti. | som VI-da-tah a mahm dveh DYEH-tyi. | Zuzana introduces herself: I'm married and I have two children. |  |
+| `d75bcb530f` | mám rada hudbu. | mahm RA-da HUD-bu. | Zuzana introduces herself: I like music. |  |
+| `7006913612` | choď na trh, prosím. | khotʸ na trkh, PRO-seem. | A shopping list: Please go to the market. |  |
+| `7f9d6649c6` | potrebujeme chlieb, mlieko a vajcia. | PO-treh-bu-yeh-meh khlyep, MLYEH-ko a VIGH-tsya. | A shopping list: We need bread, milk and eggs. |  |
+| `6843cffe5a` | a kilo paradajok. | a KI-lo PA-ra-da-yok. | A shopping list: And a kilo of tomatoes. |  |
+| `b483ee4c67` | nekupuj ryby: sú veľmi drahé. | NYEH-ku-puy RI-bi: soo VELʸ-mi DRA-heh. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `0968eb60fb` | ďakujem! vidíme sa večer. | DYA-ku-yem! VI-dyee-meh sa VEH-cher. | A shopping list: Thank you! See you this evening. |  |
+| `6b023ac687` | ahoj! teraz som v Košiciach. | A-hoy! TE-ras som f KO-shi-tsyakh. | A message from Košice: Hi! I'm in Košice now. |  |
+| `d63e49529c` | som tu prvýkrát a je tu veľmi krásne. | som tu PR-vee-kraht a yeh tu VELʸ-mi KRAHS-neh. | A message from Košice: This is my first time here, and it's very beautiful. |  |
+| `18ea6e892b` | včera som išla do múzea. | FCHEH-ra som ISH-la do MOO-zeh-a. | A message from Košice: Yesterday I went to the museum. |  |
+| `400bcb4986` | jedlo je výborné a je lacné. | YEH-dlo yeh VEE-bor-neh a yeh LATS-neh. | A message from Košice: The food is very good, and it's cheap. |  |
+| `18cede871e` | zajtra bude pršať, preto zostanem v hoteli. | ZIGH-tra BU-dyeh PR-shatʸ, PREH-to ZOS-ta-nyem v HO-te-li. | A message from Košice: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `88859f3394` | chýbaš mi! | KHEE-bash mi! | A message from Košice: I miss you! |  |
+| `fc3d9c2b08` | ahoj, zlatko! ako sa dnes máš? | A-hoy, ZLAT-ko! A-ko sa dnyes mahsh? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `cf94ab3983` | mama hovorí, že máš horúčku. | MA-ma HO-vo-ree, zheh mahsh HO-rooch-ku. | A message from Grandma: Your mum says you have a fever. |  |
+| `b6d33cbfc2` | pi čaj a veľa spi. | pi chigh a VEH-lya spi. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `13a56ccd4c` | zajtra nechoď do práce. | ZIGH-tra NYEH-khotʸ do PRAH-tseh. | A message from Grandma: Don't go to work tomorrow. |  |
+| `dc1d9d8e16` | modlím sa za teba. | MO-dleem sa za TYEH-ba. | A message from Grandma: I'm praying for you. |  |
+| `a69eb1ffe4` | skoro sa uzdrav! nech ťa Boh žehná! | SKO-ro sa UZ-drow! nyekh tya bokh ZHEH-nah! | A message from Grandma: Get well soon. God bless you! |  |
+| `5b600e4aff` | jedného dňa išla Jana na trh. | YED-neh-ho dnya ISH-la YA-na na trkh. | The lost wallet: One day Jana went to the market. |  |
+| `5e84481a02` | zrazu povedala: "kde je moja peňaženka?" | ZRA-zu PO-veh-da-la: "gdyeh yeh MO-ya PEH-nya-zhen-ka?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `062c2c2e6f` | veľmi sa bála. | VELʸ-mi sa BAH-la. | The lost wallet: She was very worried. |  |
+| `8c9f5f08b3` | jeden muž povedal: "je to vaša peňaženka?" | YE-den mush PO-veh-dal: "yeh to VA-sha PEH-nya-zhen-ka?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `70ca1791da` | "áno! ďakujem!" povedala Jana. | "AH-no! DYA-ku-yem!" PO-veh-da-la YA-na. | The lost wallet: “Yes! Thank you!” said Jana. |  |
+| `7e27db475e` | nakoniec bola šťastná. "vďaka Bohu!" | NA-ko-nyets BO-la SHTYAS-nah. "VDYA-ka BO-hu!" | The lost wallet: In the end she was happy. “Thank God!” |  |

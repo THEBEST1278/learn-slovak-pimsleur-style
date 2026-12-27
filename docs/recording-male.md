@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 823 recorded so far.
+For a man: these are the forms a man says. 0 of 838 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1013,3 +1013,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1ca4b28513` | dub | dup | name of -b, -d, -z (letter) |  |
 | `9660163d87` | včera | FCHEH-ra | name of v- (letter) |  |
 | `25a1693de4` | zelenina | ZEH-leh-nyi-na | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Slovak | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `65e3b1cb7d` | otvorené | OT-vo-reh-neh | Signs in town: Open |  |
+| `493351ea0d` | dnes zatvorené | dnyes ZAT-vo-reh-neh | Signs in town: Closed today |  |
+| `2163c9f9bb` | záchod | ZAH-khot | Signs in town: Toilet |  |
+| `ea3c80eb82` | lekáreň | LEH-kah-renʸ | Signs in town: Pharmacy |  |
+| `59132224dc` | ahoj! prepáč, meškám. | A-hoy! PREH-pahch, MESH-kahm. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `3dcab75da3` | veľmi prší. | VELʸ-mi PR-shee. | A friend who's late: It's raining a lot. |  |
+| `1ce80f79d5` | som v autobuse. | som v OW-to-bu-seh. | A friend who's late: I'm on the bus. |  |
+| `d06992fac8` | o desať minút som v kaviarni. | o DYEH-satʸ MI-noot som f KA-vyar-nyi. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `4089a70a53` | som veľmi hladný! vidíme sa! | som VELʸ-mi HLAD-nee! VI-dyee-meh sa! | A friend who's late: I'm very hungry! See you soon! |  |
+| `5b600e4aff` | jedného dňa išla Jana na trh. | YED-neh-ho dnya ISH-la YA-na na trkh. | The lost wallet: One day Jana went to the market. |  |
+| `5e84481a02` | zrazu povedala: "kde je moja peňaženka?" | ZRA-zu PO-veh-da-la: "gdyeh yeh MO-ya PEH-nya-zhen-ka?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `062c2c2e6f` | veľmi sa bála. | VELʸ-mi sa BAH-la. | The lost wallet: She was very worried. |  |
+| `8c9f5f08b3` | jeden muž povedal: "je to vaša peňaženka?" | YE-den mush PO-veh-dal: "yeh to VA-sha PEH-nya-zhen-ka?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `70ca1791da` | "áno! ďakujem!" povedala Jana. | "AH-no! DYA-ku-yem!" PO-veh-da-la YA-na. | The lost wallet: “Yes! Thank you!” said Jana. |  |
+| `7e27db475e` | nakoniec bola šťastná. "vďaka Bohu!" | NA-ko-nyets BO-la SHTYAS-nah. "VDYA-ka BO-hu!" | The lost wallet: In the end she was happy. “Thank God!” |  |
